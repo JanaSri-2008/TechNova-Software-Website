@@ -1,0 +1,262 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TechNova Software Solutions</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f7fc;
+    color: #222;
+}
+
+header {
+    background: #101c3a;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+header h2 {
+    color: #38d6ff;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #38d6ff;
+}
+
+.hero {
+    min-height: 420px;
+    background: linear-gradient(rgba(10,25,60,.8),rgba(10,25,60,.8)),
+    url("https://images.unsplash.com/photo-1519389950473-47ba0277781c") center/cover;
+    color: white;
+    text-align: center;
+    padding: 120px 20px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: #00bfff;
+    color: white;
+    padding: 13px 28px;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: #087db5;
+}
+
+section {
+    padding: 55px 8%;
+    text-align: center;
+}
+
+section h2 {
+    color: #101c3a;
+    margin-bottom: 25px;
+    font-size: 30px;
+}
+
+.about p {
+    line-height: 1.8;
+    max-width: 850px;
+    margin: auto;
+}
+
+.services {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    width: 280px;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px #00000015;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.card h3 {
+    color: #087db5;
+    margin: 15px 0;
+}
+
+.video-section {
+    background: #e5efff;
+}
+
+video {
+    width: 80%;
+    max-width: 650px;
+    border-radius: 15px;
+    margin-top: 15px;
+}
+
+.contact {
+    background: #101c3a;
+    color: white;
+}
+
+.contact h2 {
+    color: #38d6ff;
+}
+
+.contact p {
+    margin: 12px;
+}
+
+footer {
+    background: #080f20;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media(max-width: 600px) {
+    header {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    video {
+        width: 100%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h2>🚀 TechNova</h2>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#video">Video</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<div class="hero" id="home">
+    <h1>Welcome to TechNova</h1>
+    <p>Innovative Software Solutions for a Smarter Future</p>
+    <a href="#services" class="btn">Explore Our Services</a>
+</div>
+
+<section class="about" id="about">
+    <h2>About Our Company</h2>
+    <p>
+        TechNova is a modern software company that provides
+        innovative digital solutions for businesses.
+        We develop websites, mobile applications and software
+        systems to help businesses grow. Our mission is to make
+        technology simple, smart and accessible to everyone.
+    </p>
+</section>
+
+<section id="services">
+    <h2>Our Services</h2>
+
+    <div class="services">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085" alt="Web Development">
+            <h3>Web Development</h3>
+            <p>We create attractive, modern and responsive websites.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9" alt="App Development">
+            <h3>App Development</h3>
+            <p>We build user-friendly mobile applications.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71" alt="Software Solutions">
+            <h3>Software Solutions</h3>
+            <p>We provide smart software solutions for businesses.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="video-section" id="video">
+    <h2>Discover Our Technology</h2>
+    <p>Explore how technology can transform your business.</p>
+
+    <video controls poster="https://images.unsplash.com/photo-1519389950473-47ba0277781c">
+        <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+        Your browser does not support video.
+    </video>
+</section>
+
+<section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <p>📧 Email: technova@example.com</p>
+    <p>📞 Phone: +91 98765 43210</p>
+    <p>🌐 Website: www.technova.com</p>
+    <br>
+    <a href="mailto:technova@example.com" class="btn">Get In Touch</a>
+</section>
+
+<footer>
+    <p>© 2026 TechNova Software Solutions. All Rights Reserved.</p>
+    <p>Designed with HTML & CSS</p>
+</footer>
+
+</body>
+</html>
